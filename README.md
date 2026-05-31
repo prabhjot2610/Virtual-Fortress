@@ -6,7 +6,7 @@ The VirtualFortress project is dedicated to providing a robust and user-friendly
 ## Authors
 
 - [@adex42](https://www.github.com/adex42)
-
+- [@prabhjot2610]
 - [@IshaanSingh2002](https://github.com/IshaanSingh2002)
 
 
